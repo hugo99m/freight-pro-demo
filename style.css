@@ -392,3 +392,12 @@ img,svg{max-width:100%}.hero-plane{max-width:none}.form-grid>*{min-width:0}input
 .lightbox-close { position:absolute; top:12px; right:16px; display:grid; place-items:center; width:40px; height:40px; padding:0; border:1px solid #ffffff70; border-radius:50%; background:#ffffff18; color:white; font-size:26px; line-height:1; transition:background .25s,transform .25s; }
 .lightbox-close:hover { background:#ffffff30; transform:rotate(90deg); }
 @media(prefers-reduced-motion:reduce) { .about-photo-button img, .lightbox-close { transition:none; } }
+
+/* Current fleet and dedicated India / Kenya market controls. */
+.aircraft-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.aircraft-tabs [data-aircraft]{flex:1}
+.world-countries path.kenya-highlight{fill:#789f80;stroke:#006b35;stroke-width:1.2}
+.world-countries path.kenya-highlight.market-active{fill:#006b35;stroke:#123d27}
+.world-market-6 .market-name{left:32px;top:50%;bottom:auto;transform:translateY(-50%)}
+.map-stage .world-market-6:before{background:#d50917!important}
+@media(max-width:480px){.world-market-5 .market-name{transform:translateX(-20%)}.world-market-6 .market-name{left:29px;transform:translateY(-50%);font-size:8px}.world-market-3 .market-name{transform:translateX(-90%)}}
